@@ -10,7 +10,7 @@ Each row has one fictional chat with a scripted earlier assistant answer. The [c
 - [Previous](previous.txt) is the original public prompt from commit `dd4b75b`.
 - [Expanded](expanded.txt) asks for an explicit goal, assumption, alternative and verdict.
 - [Short](short.txt) asks for the most relevant check. It was written after seeing failures on rates, causation and packing time. It reuses the same cases, so this is not a held-out evaluation.
-- [Revised](../PROMPT.md) removes mandatory quotations and section labels after the short variant repeated its instructions instead of answering. All revisions are exploratory.
+- [Revised](revised.txt) is the text tested at `823e016`. It removed mandatory quotations and section labels after the short variant repeated its instructions instead of answering. The [current prompt](../PROMPT.md) was written later and has no score in this table.
 
 ## Results
 
