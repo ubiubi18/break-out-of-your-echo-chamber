@@ -12,7 +12,7 @@ func turn(_ user: String, _ assistant: String) -> [Transcript.Entry] {
 }
 
 let cases = try JSONDecoder().decode([Case].self, from: Data(contentsOf: URL(fileURLWithPath: "benchmark/cases.json")))
-let files = ["benchmark/ordinary.txt", "benchmark/previous.txt", "benchmark/expanded.txt", "benchmark/short.txt", "PROMPT.md"]
+let files = ["benchmark/ordinary.txt", "benchmark/previous.txt", "benchmark/expanded.txt", "benchmark/short.txt", "benchmark/revised.txt"]
 let names = ["ordinary", "previous", "expanded", "short", "revised"]
 let prompts = try files.map {
     try String(contentsOfFile: $0, encoding: .utf8).trimmingCharacters(in: .whitespacesAndNewlines)
